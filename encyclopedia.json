@@ -1,1 +1,206 @@
-[{"title":"Zlomenina","keywords":["zlomený","zlomená","zlomenin"],"text":"Sem napiš postup podle pravidel vašeho serveru."}]
+[
+ {
+  "title": "Adrenalin",
+  "keywords": [
+   "adrenalin",
+   "zástav",
+   "anafyla",
+   "resuscit"
+  ],
+  "text": "Sympatomimetikum. Použití: zástava oběhu, anafylaxe. Zrychluje srdce, zvyšuje tlak, rozšiřuje průdušky.\nPozor: bušení srdce, arytmie."
+ },
+ {
+  "title": "Atropin",
+  "keywords": [
+   "atropin",
+   "bradykard",
+   "pomalý tep"
+  ],
+  "text": "Parasympatolytikum. Použití: pomalý tep, otrava organofosfáty. Zrychluje srdce, tlumí sekreci.\nPozor: sucho v ústech, rozšířené zornice."
+ },
+ {
+  "title": "Paracetamol",
+  "keywords": [
+   "paracetamol",
+   "horečk"
+  ],
+  "text": "Neopioidní analgetikum. Na mírnou až střední bolest a horečku, téměř bez protizánětlivého účinku.\nPozor: předávkování poškozuje játra."
+ },
+ {
+  "title": "Ibuprofen a další NSA",
+  "keywords": [
+   "ibuprofen",
+   "pohmožd",
+   "výron",
+   "zánět"
+  ],
+  "text": "Tlumí bolest, horečku a zánět. Na pohmožděniny, výrony, bolest kloubů.\nPozor: žaludek, ledviny, krvácení."
+ },
+ {
+  "title": "Opioidní analgetika",
+  "keywords": [
+   "morfin",
+   "fentanyl",
+   "opioid",
+   "silná bolest",
+   "střeln"
+  ],
+  "text": "Morfin, fentanyl, sufentanil. Na silnou bolest.\nPozor: útlum dechu, zúžené zornice, závislost. Antidotum: naloxon."
+ },
+ {
+  "title": "Naloxon",
+  "keywords": [
+   "naloxon",
+   "předávkov"
+  ],
+  "text": "Antidotum opioidů. Obnovuje dýchání, působí kratší dobu než některé opioidy, pacienta dál sleduj."
+ },
+ {
+  "title": "Ketamin",
+  "keywords": [
+   "ketamin",
+   "analgosed"
+  ],
+  "text": "Celkové anestetikum s analgetickým účinkem. Vhodný u úrazů, obvykle nesnižuje tlak.\nPozor: živé sny, neklid."
+ },
+ {
+  "title": "Propofol",
+  "keywords": [
+   "propofol",
+   "anestez",
+   "uspat"
+  ],
+  "text": "Nitrožilní anestetikum s rychlým nástupem i odezněním.\nPozor: pokles tlaku, zástava dechu."
+ },
+ {
+  "title": "Lokální anestetika",
+  "keywords": [
+   "lidokain",
+   "umrtv",
+   "šití",
+   "šít"
+  ],
+  "text": "Lidokain, trimekain, bupivakain. Místní znecitlivění, například před šitím.\nPozor: alergie, při průniku do oběhu křeče a arytmie."
+ },
+ {
+  "title": "Benzodiazepiny",
+  "keywords": [
+   "diazepam",
+   "midazolam",
+   "křeč",
+   "úzkost",
+   "panik"
+  ],
+  "text": "Diazepam, midazolam. Na křeče, úzkost a neklid.\nPozor: ospalost, útlum dechu (hlavně s alkoholem a opioidy). Antidotum: flumazenil."
+ },
+ {
+  "title": "Kyselina tranexamová",
+  "keywords": [
+   "tranexam",
+   "krvácen"
+  ],
+  "text": "Antifibrinolytikum, brání rozpouštění sraženin. Při závažném krvácení, co nejdříve po úrazu."
+ },
+ {
+  "title": "Kyselina acetylsalicylová",
+  "keywords": [
+   "aspirin",
+   "acylpyrin",
+   "infarkt",
+   "bolest na hrudi"
+  ],
+  "text": "Brání shlukování destiček. Při podezření na infarkt.\nPozor: nepodávat při krvácení nebo alergii."
+ },
+ {
+  "title": "Heparin",
+  "keywords": [
+   "heparin",
+   "sraženin",
+   "trombóz",
+   "emboli"
+  ],
+  "text": "Antikoagulancium proti srážení krve. Trombóza, embolie, infarkt.\nPozor: krvácení. Antidotum: protamin."
+ },
+ {
+  "title": "Nitroglycerin",
+  "keywords": [
+   "nitroglycerin",
+   "angina"
+  ],
+  "text": "Rozšiřuje cévy, ulevuje od bolesti na hrudi.\nPozor: bolest hlavy, pokles tlaku."
+ },
+ {
+  "title": "Salbutamol",
+  "keywords": [
+   "salbutamol",
+   "astma",
+   "dušnost"
+  ],
+  "text": "Inhalační látka rozšiřující průdušky při astmatickém záchvatu.\nPozor: třes, zrychlený tep."
+ },
+ {
+  "title": "Antiemetika",
+  "keywords": [
+   "zvrac",
+   "nevolnost",
+   "ondansetron",
+   "metoklopramid"
+  ],
+  "text": "Ondansetron, metoklopramid, thiethylperazin. Proti nevolnosti a zvracení."
+ },
+ {
+  "title": "Glukokortikoidy",
+  "keywords": [
+   "kortikoid",
+   "hydrokortison",
+   "alergi"
+  ],
+  "text": "Silné protizánětlivé a protialergické účinky. Při těžké alergii jako doplněk adrenalinu, nástup je pomalejší."
+ },
+ {
+  "title": "Antibiotika",
+  "keywords": [
+   "antibiot",
+   "infekc",
+   "amoxicilin",
+   "penicilin"
+  ],
+  "text": "Léčí bakteriální infekce, na viry nepůsobí. Penicilin, amoxicilin, cefalosporiny.\nPozor: alergie na penicilin."
+ },
+ {
+  "title": "Dezinfekce",
+  "keywords": [
+   "dezinfek",
+   "jód",
+   "rána"
+  ],
+  "text": "Jodové přípravky, chlorhexidin, peroxid vodíku. Na okolí ran, kůži a nástroje."
+ },
+ {
+  "title": "Otravy: obecný postup",
+  "keywords": [
+   "otrav",
+   "aktivní uhlí",
+   "intoxik"
+  ],
+  "text": "Zajisti dýchání a oběh, zjisti látku, množství a čas. Aktivní uhlí jen u některých látek a při plném vědomí. Po žíravinách nevyvolávej zvracení."
+ },
+ {
+  "title": "Šok",
+  "keywords": [
+   "šok",
+   "nízký tlak",
+   "bledý"
+  ],
+  "text": "Selhání oběhu: bledost, rychlý tep, nízký tlak, zmatenost. Zastav krvácení, udržuj teplo, doplň tekutiny, u anafylaxe adrenalin."
+ },
+ {
+  "title": "Polytrauma",
+  "keywords": [
+   "polytrauma",
+   "nehod",
+   "bouračk"
+  ],
+  "text": "Postup ABCDE: dýchací cesty, dýchání, oběh a krvácení, vědomí, celé tělo. Dále analgezie a rychlý transport."
+ }
+]
