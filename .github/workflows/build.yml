@@ -1,0 +1,24 @@
+name: build
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sestavit
+        working-directory: client
+        env:
+          FEEDBACK_WEBHOOK: ${{ secrets.FEEDBACK_WEBHOOK }}
+          LIBCLANG_PATH: C:\Program Files\LLVM\bin
+        run: cargo build --release
+      - name: Vydat
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(grep -m1 '^version' client/Cargo.toml | cut -d'"' -f2)
+          echo "$V" > version.txt
+          gh release view "v$V" || gh release create "v$V" --title "v$V" --notes "Pillbox $V"
+          gh release upload "v$V" client/target/release/pillbox.exe version.txt encyclopedia.json --clobber
