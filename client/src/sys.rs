@@ -1,38 +1,10 @@
 use cpal::traits::{DeviceTrait, HostTrait, StreamTrait};
-use enigo::{Direction::Click, Enigo, Key, Keyboard, Settings};
 use std::{io::{Read, Write}, sync::{atomic::{AtomicBool, Ordering}, Arc, Mutex}, thread, time::Duration};
 
 pub fn log(msg: &str) {
     if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open("pillbox.log") {
         let _ = writeln!(f, "{} {msg}", chrono::Local::now().format("%F %T"));
     }
-}
-
-/// Píše řádky do chatu FiveM: T, text, Enter. "wait 5" = pauza v sekundách.
-pub fn run_macro(lines: String, stop: Arc<AtomicBool>, busy: Arc<AtomicBool>) {
-    if busy.swap(true, Ordering::SeqCst) { return; }
-    stop.store(false, Ordering::SeqCst);
-    thread::spawn(move || {
-        let r = (|| -> Result<(), Box<dyn std::error::Error>> {
-            let mut e = Enigo::new(&Settings::default())?;
-            for l in lines.lines().map(str::trim).filter(|l| !l.is_empty()) {
-                if stop.load(Ordering::SeqCst) { break; }
-                if let Some(s) = l.strip_prefix("wait ").and_then(|s| s.parse::<u64>().ok()) {
-                    thread::sleep(Duration::from_secs(s.min(60)));
-                    continue;
-                }
-                e.key(Key::Unicode('t'), Click)?;
-                thread::sleep(Duration::from_millis(250));
-                e.text(l)?;
-                thread::sleep(Duration::from_millis(150));
-                e.key(Key::Return, Click)?;
-                thread::sleep(Duration::from_millis(2500));
-            }
-            Ok(())
-        })();
-        if let Err(err) = r { log(&format!("makro: {err}")); }
-        busy.store(false, Ordering::SeqCst);
-    });
 }
 
 /// loopback = zvuk z počítače (FiveM), jinak mikrofon. Přepis běží lokálně.
